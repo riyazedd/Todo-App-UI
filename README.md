@@ -32,11 +32,6 @@ https://github.com/user-attachments/assets/dc3cbc58-8472-43e3-9e36-ed82ceaf6399
 
 ## Run locally
 
-```bash
-npm install
-npm run dev
-```
-
 🚀 Quick Start
 
 ### Installation
